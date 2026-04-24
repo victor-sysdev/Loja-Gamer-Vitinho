@@ -1,59 +1,51 @@
-# LojaGamerVitinho
+🎮 Loja Gamer Vitinho
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.24.
+Projeto desenvolvido como parte da atividade acadêmica:
 
-## Development server
+Atividade 1 — Implementação da Tela Inicial de uma Loja de Jogos com Angular
+Curso: CTMSP_DDF_QO_FULLST_251T01_IAPIS_QUA.459.028
 
-To start a local development server, run:
+📌 Sobre o Projeto
 
-```bash
-ng serve
-```
+A Loja Gamer Vitinho é uma aplicação front-end desenvolvida com Angular que simula a página inicial de um e-commerce de jogos.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Angular
+TypeScript
+HTML5
+CSS3
+Node.js
 
-## Code scaffolding
+⚙️ Como Executar
+# Clone o repositório
+git clone https://github.com/victor-sysdev/loja-gamerVitinho.git
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+# Acesse a pasta
+cd loja-gamerVitinho
 
-```bash
-ng generate component component-name
-```
+# Instale as dependências
+npm install
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+# Execute o projeto
+npm start
 
-```bash
-ng generate --help
-```
+Acesse em:
 
-## Building
+http://localhost:4200
 
-To build the project run:
+🧠 Aprendizados
 
-```bash
-ng build
-```
+Durante o desenvolvimento, foram aplicados conceitos como:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Criação de componentes no Angular
+Binding de dados
+Organização de projeto escalável
+Boas práticas de front-end
 
-## Running unit tests
+📌 Melhorias Futuras
+ Integração com API de produtos
+ Carrinho de compras
+ Sistema de login
+ Responsividade avançada
+ Deploy online
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
